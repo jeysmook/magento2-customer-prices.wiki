@@ -1,4 +1,4 @@
 # Database
 
 ## Table storage for customer prices
-![diagram](https://nowystyl.ua/ofisni-krisla-152)
+![diagram](https://drive.google.com/file/d/1kI9c4qqoyzfLfJrDkLd72-XNSVrH6Now/view?usp=sharing)
