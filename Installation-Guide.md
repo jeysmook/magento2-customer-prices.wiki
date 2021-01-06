@@ -7,4 +7,7 @@
 6. After installation please run the reindex command: `php bin/magento indexer:reindex`
 
 ## Installation as a composer package
-`composer require jeysmook/magento2-customer-prices`
+1. Open Magento 2 project and go to the root directory.
+2. `composer require jeysmook/magento2-customer-prices`
+3. Run needed commands: `php bin/magento setup:upgrade && php bin/magento setup:di:compile` if you need please run these commands also: `php bin/magento module:enable Jeysmook_CustomerPrices`, `php bin/magento setup:static-content:deploy`
+4. After installation please run the reindex command: `php bin/magento indexer:reindex`
