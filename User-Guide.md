@@ -1,1 +1,2 @@
 * [How to create a new customer price?](https://github.com/jeysmook/magento2-customer-prices/wiki/How-to-create-a-new-customer-price%3F)
+* [How to delete the customer price?](https://github.com/jeysmook/magento2-customer-prices/wiki/How-to-delete-the-customer-price%3F)
