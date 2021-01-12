@@ -1,3 +1,5 @@
+Go back to the [User Guide](https://github.com/jeysmook/magento2-customer-prices/wiki/User-Guide)
+
 ### Using Grid
 1. Log in to the admin panel.
 2. Go to the `Catalog` → `Customer Prices`.
