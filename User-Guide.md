@@ -1,7 +1,7 @@
 # How to create a new customer price?
 1. Log in to the admin panel.
 2. Go to the `Catalog` → `Customer Prices` and click on the `Add` button.
-![How to create a new customer price: step 2](https://jeysmook.com/Jeysmook_CustomerPrices/images/user_guide_create_step_2.jpg)
+![How to create a new customer price: step 2](https://jeysmook.com/Jeysmook_CustomerPrices/images/user_guide_create_step_2.jpg =640x)
 3. Choose the scope of your customer price.
 ![How to create a new customer price: step 3](https://jeysmook.com/Jeysmook_CustomerPrices/images/user_guide_create_step_3.jpg)
 4. Go to the `Product` section and click on the `Assing product` button.
